@@ -1,0 +1,83 @@
+{
+  "source_commit": "5013741502ed812d072b07ad099004ca6e240122",
+  "files": [
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261127-094.md",
+      "dest": "research/vacuum/cycles/TV-20261127-094/TV-20261127-094.md",
+      "source_blob": "eec7e89de4ce416db1108dd11a7caa7a455ecbbc",
+      "verbatim": false
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261127-094-draw.txt",
+      "dest": "research/vacuum/cycles/TV-20261127-094/TV-20261127-094-draw.txt",
+      "source_blob": "b5454d46cf308bbb02c7469227ad24724bfd8c21",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261127-094-probe.py",
+      "dest": "research/vacuum/cycles/TV-20261127-094/TV-20261127-094-probe.py",
+      "source_blob": "8f7973e437bd66ca2621b65fb81a73ab2eb4e0aa",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261127-094-output.json",
+      "dest": "research/vacuum/cycles/TV-20261127-094/TV-20261127-094-output.json",
+      "source_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261127-094-stderr.txt",
+      "dest": "research/vacuum/cycles/TV-20261127-094/TV-20261127-094-stderr.txt",
+      "source_blob": "fb19d311199be673f3a1ae1403618d2514b87f0d",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261127-094-freeze.md",
+      "dest": "research/vacuum/cycles/TV-20261127-094/TV-20261127-094-freeze.md",
+      "source_blob": "cfad2ce9c1f2d25d71dbdc34b7153180227520d4",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261127-094-prereg.md",
+      "dest": "research/vacuum/cycles/TV-20261127-094/TV-20261127-094-prereg.md",
+      "source_blob": "a652bb583b2f3ba3ea78a7cae48f9c53b67e9359",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261203-222.md",
+      "dest": "research/vacuum/cycles/TV-20261203-222/TV-20261203-222.md",
+      "source_blob": "99a2f350fce315f45d6d824d0e45a7244db002a0",
+      "verbatim": false
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261203-222-draw.txt",
+      "dest": "research/vacuum/cycles/TV-20261203-222/TV-20261203-222-draw.txt",
+      "source_blob": "e28d0e9d05fcafdc52ee9c49f35b4a841175d002",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261203-222-probe.py",
+      "dest": "research/vacuum/cycles/TV-20261203-222/TV-20261203-222-probe.py",
+      "source_blob": "640a24c19e3ece4c389adfb03412441bb954e617",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261203-222-output.json",
+      "dest": "research/vacuum/cycles/TV-20261203-222/TV-20261203-222-output.json",
+      "source_blob": "fba81978ff41e7b1c2b377b21b202db3af1e03ac",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261203-222-freeze.md",
+      "dest": "research/vacuum/cycles/TV-20261203-222/TV-20261203-222-freeze.md",
+      "source_blob": "311eed76d9e6a403d000813a78a07e740cd16189",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261203-222-gates.md",
+      "dest": "research/vacuum/cycles/TV-20261203-222/TV-20261203-222-gates.md",
+      "source_blob": "79c7b56b52501ffdc14d3f6ed37b117612d1672c",
+      "verbatim": true
+    }
+  ]
+}

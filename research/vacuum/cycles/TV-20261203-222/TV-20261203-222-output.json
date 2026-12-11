@@ -1,0 +1,1 @@
+{"G1_triangle_phase_checks": 19760, "G2_parallelogram_phase_checks": 21440, "G3_unit_triangle_phases": 90, "G4_noninteger_pair_counts": [1, 0], "G4_tetra_pair_counts": [1, 0], "cpu_seconds": 0.9000852699999999, "gates": ["PASS", "PASS", "PASS", "PASS"], "panels_each": 248, "variance_independent_pair": "1/8", "variance_reflected_pair": "0", "variance_single": "1/4"}

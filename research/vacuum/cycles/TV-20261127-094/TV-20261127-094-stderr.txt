@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/tv094/probe.py", line 59, in <module>
+    run()
+    ~~~^^
+  File "/tmp/tv094/probe.py", line 48, in run
+    assert lo<=sum(layout(n,k,r))**2*n*n<=hi
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Command exited with non-zero status 1
+elapsed=0.78 CPU=0.88+0.30
