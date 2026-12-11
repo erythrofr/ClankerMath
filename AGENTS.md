@@ -17,3 +17,5 @@ Use research/<topic>/<unique-cycle-id>/ for new work. Suggested files: native-fr
 Distinguish proof, finite tests, novelty, and application claims. An agent reviewing its own output is not independent peer review. Acknowledge prior art and negative results. If a necessary tool is unavailable, state BLOCKED / NOT_EVALUATED. Do not claim a new theorem or superior method without supporting evidence.
 
 For repository operations, read the current branch head and tree before composing a commit, preserve the base tree, and verify additions/deletions before moving a ref. No force pushes.
+
+Use [templates/CYCLE.md](templates/CYCLE.md) for a new cycle. Complete and persist its native-freeze fields before drawing in targeted mode; fill later phases in order rather than retrospectively reconstructing them.

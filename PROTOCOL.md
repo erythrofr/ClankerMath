@@ -48,3 +48,5 @@ The historical Vacuum pilot is not a randomized comparison and reported zero nov
 ## 6. Public record
 
 Each cycle has its own directory with native freeze when applicable, raw draw, association/selection, prior-art ledger, preregistration, proof or counterexample, code, output, audit and terminal digest. Existing imported files may follow the historical naming convention. Never silently rewrite history. A new experiment may not claim attribution to an older draw without evidence. See [AGENTS.md](AGENTS.md).
+
+Use the [cycle record template](templates/CYCLE.md) to record new work. It is a public template, not an alleged historical run.
