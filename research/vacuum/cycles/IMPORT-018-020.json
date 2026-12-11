@@ -1,0 +1,55 @@
+{
+  "source_commit": "5013741502ed812d072b07ad099004ca6e240122",
+  "files": [
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261126-018.md",
+      "dest": "research/vacuum/cycles/TV-20261126-018/TV-20261126-018.md",
+      "source_blob": "a4a48edb4d2618092ea39b3049faed9cdeaa32ad",
+      "verbatim": false
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261126-018-draw.txt",
+      "dest": "research/vacuum/cycles/TV-20261126-018/TV-20261126-018-draw.txt",
+      "source_blob": "e560c02b309b6c12e431eb57f461ab6bbaa9d779",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261126-018-probe.py",
+      "dest": "research/vacuum/cycles/TV-20261126-018/TV-20261126-018-probe.py",
+      "source_blob": "9c3d5deab4c64087d8ff3229780394495a112e81",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261126-018-output.json",
+      "dest": "research/vacuum/cycles/TV-20261126-018/TV-20261126-018-output.json",
+      "source_blob": "21317456d8360ef079952b66a9085075cdb0847e",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261126-020.md",
+      "dest": "research/vacuum/cycles/TV-20261126-020/TV-20261126-020.md",
+      "source_blob": "416a88da1a0e9216e327cce205a821cb7a0c9f7e",
+      "verbatim": false
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261126-020-draw.txt",
+      "dest": "research/vacuum/cycles/TV-20261126-020/TV-20261126-020-draw.txt",
+      "source_blob": "559c8c1fb092b8ae797f5bda3a91afc11e525f30",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261126-020-probe.py",
+      "dest": "research/vacuum/cycles/TV-20261126-020/TV-20261126-020-probe.py",
+      "source_blob": "605efc7140cd984644696463f6dff2ae7f0f2b23",
+      "verbatim": true
+    },
+    {
+      "source": "projects/tarot-vacuum-20261126/cycles/TV-20261126-020-output.json",
+      "dest": "research/vacuum/cycles/TV-20261126-020/TV-20261126-020-output.json",
+      "source_blob": "bcfd6b8f69873acc45d6e26b192e9cefd613c3a2",
+      "verbatim": true
+    }
+  ],
+  "preregistration_source_blob": "85ddd000c62f9e79dcf67ed1e16c1368824d1ffe",
+  "preregistration": "Per-cycle extracted JSON from original batch; not byte-identical to source batch"
+}

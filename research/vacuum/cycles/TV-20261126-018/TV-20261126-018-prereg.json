@@ -1,0 +1,18 @@
+{
+  "mode": "VACUUM / lot de douze, pistes de transfert facultatives",
+  "budget": "une sonde CPU locale par cycle ; sans GPU",
+  "generator_sha256": "568504a6f784994351daec1b59c159ac8c9f906dc403f857f7c378a37a779dd6",
+  "method": "Associations gelées avant web, critères après antériorité et avant calcul.",
+  "source_blob": "85ddd000c62f9e79dcf67ed1e16c1368824d1ffe",
+  "extracted_cycle": {
+    "cycle": 18,
+    "seed": 2026112618,
+    "draw": "01. Auto-congruence mésoscopique de fragments de dissipation galoisienne sous permutation de pistons fossiles\n02. Spectre récursif de sédimentation unipolaire\n03. Équivalence fractalaire à la frontière entre bruit cohomologique et cavitations spectrales\n04. Obstruction cohomologique — décohérence récursive — trombones fossiles\n05. Dualité holotropique de fragments de métamorphisme unipolaire sous renormalisation de fromages supersinguliers\n06. Le fibré supersingulier mime la collision galoisienne par superposition de dérives continentales transversales\n07. Obstruction inverse dans le sillage d’effondrement spectral à travers nostalgies mésoscopiques",
+    "card": 2,
+    "title": "Spectre récursif de sédimentation",
+    "hypothesis": "Quel préfixe de moments locaux d'un opérateur tridiagonal reste exact après troncature spatiale ? Chercher le premier trajet aller-retour manquant.",
+    "parked": "7: effondrement spectral, pas de métrique supplémentaire.",
+    "other_cards": "Consignées, aucune autre association retenue avant consultation.",
+    "gate": "Tridiagonales symétriques de taille r+2, coupe aux r premiers sites, r=1..8, trois familles de diagonales et arêtes entières non nulles. Moments au site 0 identiques jusqu'à 2r-1 ; écart au degré 2r = produit des carrés des r arêtes traversées. Contrôle arête coupée nulle."
+  }
+}
