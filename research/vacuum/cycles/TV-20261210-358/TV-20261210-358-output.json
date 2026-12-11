@@ -1,0 +1,1 @@
+{"cases": 714, "coprime_checks": 54, "cpu_seconds": 0.004059118000000028, "full_over": 159, "g1": 714, "g2": 203, "g3": 714, "gates": {"G1": true, "G2": true, "G3": true, "G4": true}, "product_over": 473, "tuples": 203, "witnesses": {"2,2,2": 2, "2,3,5": [30, 6, 2], "4,6,9": [36, 12, 4]}}
